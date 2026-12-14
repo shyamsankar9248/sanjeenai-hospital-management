@@ -1,0 +1,104 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/registration.css'%}">
+</head>
+<body>
+    <div class="container">
+
+        <div class="navbar">
+          <div class="navleft">
+          <img src="{% static 'image/logo.png' %}" alt="" class="logo">
+          </div>
+          <h2 id="get">Get Your Appointment in 3 Simple Steps</h2>
+        <div class="steps">
+                <div class="box1">
+                    <h1 id="stp">step-1</h1>
+                    <p id="stpp">Choose Department</p>
+                </div>
+                <span id="ar1">&rarr;</span>
+                <div class="box2">
+                    <h1 id="stp">step-2</h1>
+                    <p id="stpp">Choose Doctor</p>
+                </div>
+                <span id="ar2">&rarr;</span>
+                <div class="box3">
+                    <h1 id="stp">step-3</h1>
+                    <p id="stpp">Enter details&Book</p>
+                </div>
+                
+            
+        </div>
+         <div class="line"> </div>
+        </div>
+        <h1 id="qut">compassionate care, Better Health, Better Towmarrow </h1>
+        <div class="registration">
+            <div class="doc">
+
+               <img src="{% static 'image/doc4.jpg' %}" alt="" class="docphoto">
+               <h2 id="doc_name"> DR.EDVIN THOMAS</h2>
+                <div class="heading">
+                <h3 id="dpt">Orthopedic</h3>
+                <h3 id="op">Consultation Fee: ₹500</h3>
+                <h3 id="fee">OP Number: 11</h>
+                </div>
+               
+            </div>
+            
+
+
+            
+            <div class="formpart">
+            <!-- <h3 id="motto">Every Touch with Compassion.
+                 Every Treatment with Excellence. Healing 
+                  </h3>
+                  <h3  id="motto2">
+                   with Heart.</h3> -->
+
+               <div class="formbox">
+                 <form action="">
+                    <label for=""> patient name</label><br>
+                    <input type="text" id="name" placeholder="Enter your name"> <br>
+                    <!-- <label for=""> Registered Phone No:</label></label><br> -->
+                    <!-- <input type="text" id="phone"><br> -->
+                    <label for="">password</label><br>
+                    <input type="password" id="pasd" placeholder="Enter your password"><br>
+                    <label for="">Consultation date:</label><br>
+                    <input type="date" id="date"><br>
+                    <div class="btn">
+                      <button id="b1">
+                        <img src="{% static 'image/button.png'%}" alt="" class="btnlogo" >
+                         BOOK AN APPOINMENT </button>
+                   </div>
+                   <div class="btn2">
+                    <button type="button" id="b2">
+                     <!-- <img src="{% static 'image/button.png' %}" class="btnlogo"> -->
+                      NEW PATIENT REGISTER
+                     </button>
+                      </div>
+
+                   </div>
+                    
+
+        
+                    
+                     
+                </form>
+               </div>
+            </div>
+        </div>
+
+  
+    </div>
+    <script>
+       document.getElementById("b2").onclick = function()
+        {
+          window.location.href = "{% url 'new_patient' %}";
+        };
+</script>
+</body>
+</html>

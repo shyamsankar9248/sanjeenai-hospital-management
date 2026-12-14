@@ -1,0 +1,133 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/about.css'%}">
+</head>
+<body>
+    <div class="container">
+        <img src="{% static 'image/aboutcov.png' %}" alt="">
+           <!-- navbar------------------------------------------------------------------- -->
+        <div class="navbar">
+
+            <div class="navleft">
+                 <img src="{% static 'image/logo.png' %}" alt="" class="logo">
+
+            </div>
+            <div class="navright">
+                    
+
+                    <a href="{% url 'home' %}"><h4>Home</h4></a>
+                    <a href="{% url 'fecilitypage'%}"><h4>Facilities & Services</h4></a>
+                    <a href="{% url 'department' %}"> <h4>Departments</h4></a>
+                    <a href="{% url 'docpage' %}"><h4>Doctors</h4></a>
+                    <!-- <h4>Education</h4> -->
+                    <a href="{% url 'aboutpage' %}"> <h4>About Us</h4></a>
+                    <a href="{% url 'contactpage' %}"><h4>Contactus</h4></a>
+                    
+            </div>
+            
+        </div>
+        
+        <div class="about">
+            <h1>About Sanjivani</h1>
+            <p id="aboutpara">Sanjivani has a proud legacy of service in education and social upliftment, dedicated to empowering communities through knowledge and opportunity. Established with a vision to advance learning and ethical values, Sanjivani has grown into a respected network of educational institutions shaping thousands of futures.
+
+           Building on this strong foundation, Sanjivani represents our commitment to extending that mission into healthcare — delivering quality medical education, advanced treatment, and compassionate service to society. Through innovation, accessibility, and integrity, we continue to strengthen both healthcare and human potential.</p>
+           <h1 id="legacy">Our Legacy of Excellence</h1>
+           <ul>
+            <li>500+ bedded Multi-Super Specialty Hospital established in 2003.</li>
+            <li>Spread across a 60-acre campus with state-of-the-art healthcare infrastructure</li>
+            <li>Campus includes the Medical College, Dental College, Nursing College, and Paramedical Sciences.</li>
+            <li>Equipped with world-class medical technology and modern diagnostic facilities.</li>
+            <li>Delivers healthcare that meets international standards of quality and patient safety.</li>
+            <li>Committed to providing personalized, compassionate, and patient-centered care.</li>
+            <li>Has transformed healthcare services in the region through continuous innovation and clinical excellence.</li>
+           </ul>
+           <img src="{% static 'image/aaa.png'%}" alt="" class="aaa">
+           <div class="whyhead">
+            <h1>Why Choose Sanjivani Hospital</h1>
+            <p id="whypara">Sanjivani Hospital is a 800+bedded multi-super specialty hospital established in 2003 committed to deliver top quality patient care to the needies. We are determined to provide excellent health care at affordable cost to our patients with our highly experienced health care professionals. Our aim is to develop and maintain an unrivalled clinical expertise to provide quality treatment with excellent service by the dedicated team of experienced hands.</p>
+           </div>
+           <img src="{% static 'image/abt.png'%}" alt="" class="abt">
+
+
+        </div>
+        <div class="vsnbanner">
+             <h1 id="dot">.</h1>
+            <div class="vision">
+                
+            <div class="content">
+                <div class="content_heading">
+                   
+                    <h1 id="vsn">Our vision</h1>
+                </div>
+                <div class="vision_para">
+                    <h3>A Beacon of Enlightenment and Service to Mankind</h3>
+                    <p id="vpara">The Sanjivani is the end of an arduous trek of a once beleaguered community from the womb of ignorance, illiteracy and ignominy. Leaving aside the horrors of 1921, the partition of minds in 1947, we hold our hands with the brethren of our fraternal communities and march forward into a new dawn of scientific temper and secular ethos. Our vanguard is the great teachers who have taught us the timeless values of knowledge, love and compassion. For these achievements, we shower our thanksgiving only to the Master of the Universe God Almighty. Our inspiration is the great helmsman, Dr. PK Abdul Ghafoor and his band of community leaders who inspired us to success From the portals of this great institution Let sally forth healers, leaders, teachers and philanthropists of this community and nation Let this institution mother, foster and nurture many in the service of mankind May the future generations view this seat of learning as the Academy</p>
+                </div>
+            </div>
+        </div>
+        </div>
+        <!-- footer----------------------------------------------- -->
+        <div class="footter">
+            <div class="nav2">
+                    <a href="{% url 'home' %}"><h4 id="fh">Home</h4></a>
+                    <a href="{% url 'fecilitypage'%}"><h4 id="fh">Facilities & Services</h4></a>
+                    <a href="{% url 'department' %}"> <h4 id="fh">Departments</h4></a>
+                    <a href="{% url 'docpage' %}"><h4 id="fh">Doctors</h4></a>
+                    <!-- <h4>Education</h4> -->
+                    <a href="{% url 'aboutpage' %}"> <h4 id="fh">About Us</h4></a>
+                    <a href="{% url 'contactpage' %}"><h4 id="fh">Contactus</h4></a>
+                    
+            </div>
+            <div class="ftcards">
+                <div class="card5">
+                <h2 id="chead">Office Address</h2>
+                <p id="cpara">Sanjivani Hospital Complex Limited,
+                Kanniyampuram Post,
+                Ottapalam,
+                Palakkad,
+                Kerala,
+                INDIA. Pin Code : 679 104.</p>
+            </div>
+            <div class="card6">
+                <h2 id="chead">Address of Nursing School</h2>
+                <p id="cpara">School of Nursing,
+                sanjivani Hospital Complex Ltd.
+                Kanniyampuram, Ottapalam
+                Palakkad,
+                Kerala State, IND</p>
+
+            </div>
+            <div class="card7">
+                <h2 id="chead">Address of Nursing college</h2>
+                <p id="cpara">Sanjivani Institute Of Nursing Sciences (VINS),
+                Manisseri, Ottapalam,
+                Palakkad,
+                Kerala. PIN: 679521</p>
+            </div>
+            <div class="card8">
+                <h2 id="chead">Telephone</h2>
+                <p id="cpara">0466-2344900 Hot line Number
+                0466-2244423 (Reception)
+                09061340123 (Reception) Mobile
+                0466-2244405 (Office)</p>
+            </div>
+
+            </div>
+            <div class="company">
+                <h4 id="cname">© 2026 sanjivani Hospital Complex Ltd. All Rights Reserved | Powered by Deep Codex</h4>
+            </div>
+
+            
+        </div>
+    </div>
+
+
+</body>
+</html>

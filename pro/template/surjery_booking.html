@@ -1,0 +1,128 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+            <link rel="stylesheet" href="{% static 'css/gm_booking.css'%}">
+
+</head>
+<body>
+    <div class="navbar">
+
+
+     <div class="navleft">
+        <img src="{% static 'image/logo.png' %}" alt="" class="logo">
+      </div>
+        <h2 id="get">Get Your Appointment in 3 Simple Steps</h2>
+        <div class="steps">
+                <div class="box1">
+                    <h1 id="stp">step-1</h1>
+                    <p id="stpp">Choose Department</p>
+                </div>
+                <span id="ar1">&rarr;</span>
+                <div class="box2">
+                    <h1 id="stp">step-2</h1>
+                    <p id="stpp">Choose Doctor</p>
+                </div>
+                <span>&rarr;</span>
+                <div class="box3">
+                    <h1 id="stp">step-3</h1>
+                    <p id="stpp">Enter details&Book</p>
+                </div>
+                
+            </div>
+          </div>
+         <div class="line"> </div>
+  </div>
+
+  
+    
+
+
+        <h1 id="Choose">Doctors</h1>
+     
+            <div class="first_row">
+                <div class="doc1_proffile">
+                    <div class="profile">
+                        <div class="effect">
+                            <div class="imganddis">
+                              <img src="{% static 'image/doc5.jpg' %}" alt="" class="docphoto">
+                               <h3>Name : DR.VINCENT GOMAS</h3>
+                               <h3>Department : General Surgery </h3>
+                               <h3>Op : Morning: 10:00 am  1:00 pm </h3>
+                               <h3 id="op">Afternoon: 2:00 pm  5:00 pm</h3>
+                            </div>
+                            
+                        </div>
+                        <div class="docdiscription">
+                            <h1>DR.VINCENT GOMAS</h1>
+                            <p id="docpara">Dr. Vincent Gomas is a dedicated General Medicine specialist with extensive experience in diagnosing, treating, and preventing a wide range of adult health conditions. He is committed to delivering compassionate, patient-centered care while focusing on accurate diagnosis, preventive healthcare, and long-term wellness. Dr. Vincent Gomas believes in building strong relationships with patients and providing personalized treatment plans to ensure the best possible health outcomes. General Medicine specialist with extensive experience in diagnosing, treating, and preventing a wide range of adult health conditions. </p>
+                              <div class="list">
+                              <h1>SPECIALIZATIONS </h1>
+                              <ul>
+                                <li>Trauma and Emergency Surgery</li>
+                                <li>Skin and Soft Tissue Surgery</li>
+                                <li>Surgical Oncology (Basic Cancer Surgery)</li>
+                              </ul>
+                              <div class="btn">
+                              <a href="{% url 'gomas'%}">
+                                <div class="btn">
+                              <button id="b1">
+                              <img src="{% static 'image/button.png'%}" alt="" class="btnlogo" >
+                                BOOK AN APPOINTMENT </button>
+                             </div>
+                              </a>
+                              
+                        </div>
+                        </div>
+                      
+                    </div>
+                </div>
+                
+            </div>
+            <!-- ----------------doctor6---------------------------------------------------- -->
+
+            <div class="sixth_row">
+                <div class="doc1_proffile">
+                    <div class="profile">
+                        <div class="effect">
+                            <div class="imganddis">
+                              <img src="{% static 'image/doc6.jpg' %}" alt="" class="docphoto">
+                               <h3>Name : DR.ALEENA</h3>
+                               <h3>Department : General Surgery  </h3>
+                               <h3>Op : Morning: 10:00 am  1:00 pm </h3>
+                               <h3 id="op">Afternoon: 2:00 pm  5:00 pm</h3>
+                            </div>
+                            
+                        </div>
+                        <div class="docdiscription">
+                            <h1>DR.ALEENA</h1>
+                            <p id="docpara">Dr. Aleena is a dedicated General Medicine specialist with extensive experience in diagnosing, treating, and preventing a wide range of adult health conditions. He is committed to delivering compassionate, patient-centered care while focusing on accurate diagnosis, preventive healthcare, and long-term wellness. Dr. Aleena believes in building strong relationships with patients and providing personalized treatment plans to ensure the best possible health outcomes. General Medicine specialist with extensive experience in diagnosing, treating, and preventing a wide range of adult health conditions. </p>
+                              <div class="list">
+                              <h1>SPECIALIZATIONS </h1>
+                              <ul>
+                                <li>Thyroid Surgery</li>
+                                <li>Colorectal Surgery</li>
+                                <li>Trauma & Emergency Surgery</li>
+                              </ul>
+                              <a href="{% url 'aleena'%}">
+                                <div class="btn">
+                              <button id="b1">
+                              <img src="{% static 'image/button.png'%}" alt="" class="btnlogo" >
+                                BOOK AN APPOINTMENT </button>
+                             </div>
+                              </a>
+                              
+                        </div>
+                        </div>
+                      
+                    </div>
+                </div>
+                
+            </div>
+
+
+</body>
+</html>

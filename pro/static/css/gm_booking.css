@@ -1,0 +1,303 @@
+*
+{
+    margin: 0;
+    padding: 0;
+            font-family: 'Montserrat', sans-serif;
+
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.doc1
+{
+    height: 150px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.6);
+  
+
+}
+.docphoto
+{
+     height: 150;
+    width: 300px;
+    border-radius: 10px;
+    
+    
+
+    
+
+
+}
+h3
+{
+
+    color: rgb(75, 75, 75);
+    font-family: 'Montserrat', sans-serif;
+    padding: 3px;
+
+
+}
+.profile
+{
+    display: flex;
+}
+.docdiscription
+{
+    margin-left: 50px;
+    
+}
+.first_row
+{
+    
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 400px;
+
+}
+.imganddis
+{
+    box-shadow: 0 4px 12px rgba(0,0,0,.6);
+    border-radius: 10px;
+    padding: 30px;
+    gap: 20px;
+
+}
+h1
+{
+    font-family: 'Montserrat', sans-serif;
+    color:rgb(18, 92, 177);
+    margin-top: 10px;
+
+
+}
+#docpara
+{
+    font-family: 'Montserrat', sans-serif;
+    color: rgb(75, 75, 75);
+    font-size: 20px;
+    gap: 50px;
+    margin-top: 30px;
+
+
+}
+#op
+{
+    color: rgb(75, 75, 75);
+    font-family: 'Montserrat', sans-serif;
+    margin-left: 40px;
+}
+
+ul
+{
+    color: rgb(75, 75, 75);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+    margin-left: 20px;
+    margin-top: 15px;
+}
+ul li::marker 
+{
+       
+    color:rgb(18, 92, 177);
+  
+}
+
+
+#b1
+{
+    position: absolute;
+    height: 50px;
+    width: 360px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(245, 243, 243, 0.926); 
+    border: 0cap;
+    background-color:rgb(20, 100, 192);
+    font-family: 'Montserrat', sans-serif;
+    color: aliceblue;
+    justify-content: center;
+    align-items: center;
+    /* font-size: large; */
+    display: flex;
+    gap: 10PX;
+    cursor: pointer;
+    margin-top: 25px;
+
+
+
+
+}
+.btnlogo
+{
+    
+    height: 50px;
+    width: 50px;
+    
+
+}
+.list
+{
+    margin-top: 30px;
+}
+#ourdoc
+{
+    color:rgb(18, 92, 177);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 60px;
+    margin-left: 70px;
+    margin-top: 50px;
+    
+    position: absolute;
+    
+
+
+
+
+}
+.second_row
+{
+    
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 90px;
+    padding-bottom: 50px;
+    
+}
+.docphoto4
+{
+    width: 300px;
+    height: 303px;
+} 
+#Choose
+{
+     color:rgb(21, 82, 152);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 65px;
+    margin-top: 200px;
+    position: absolute;
+    margin-left: 60px;
+
+    
+
+    /* padding-top: 40px;
+    padding-left: 50px; */
+padding: 50px;
+    
+}
+
+
+
+.navbar 
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 20px;
+    width: calc(100% - 40px);
+    height: 130px;
+    display: flex;
+    border-radius: 20px;
+    /* box-shadow: 0 4px 12px rgba(0,0,0,.3); */
+}
+.logo
+{
+
+    height: 200px;
+    width: 250px;
+
+}
+.line
+{
+    width:1320px;
+    height: 1px;
+    background-color: rgb(15, 138, 102);
+    margin-top: 158.5px;
+    position: absolute;
+    top: 0;
+    margin-left: 185px;
+    border: thin;
+        box-shadow: 0 4px 12px rgba(4, 4, 2, 1);
+
+
+}
+.steps
+{
+  display: flex;
+  justify-content: space-around;
+  
+  width: 50%;
+  margin-left: 500px;
+  margin-top: 30px;
+}
+.box1,.box2,.box3
+{ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: solid;
+    padding: 10px;
+    height: 45px;
+     border-radius: 10px;
+     border-color: rgb(116, 116, 116);
+     width: 180px;
+
+
+}
+#stp
+{
+  font-size:15px;
+  /* margin-left: 50px; */
+ color:  rgb(116, 116, 116);
+ /* padding-top: 10px; */
+
+  
+}
+#stpp
+{
+    padding: 10px;
+     color:  rgb(116, 116, 116);
+
+   
+
+
+}
+span
+{
+    font-size:20px;
+  
+ /* color: rgb(18, 92, 177); */
+ font-size: 30px;
+ margin-top: 20px;
+  color:  rgb(116, 116, 116);
+
+
+
+}
+h2
+{
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 50px;
+        color: rgb(18, 92, 177);
+
+
+}
+.box1
+{
+    border-color:rgb(18, 92, 177);;
+}
+#ar1
+{
+    color: rgb(18, 92, 177);
+}
+.sixth_row
+{
+    display: flex;
+    justify-content: space-around;
+    padding: 8px;
+    margin-top: 90px;
+    
+}

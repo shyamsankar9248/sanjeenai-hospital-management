@@ -1,0 +1,91 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/new_patient.css'%}">
+</head>
+<body>
+    <div class="container">
+
+        <div class="navbar">
+          <div class="navleft">
+          <img src="{% static 'image/logo.png' %}" alt="" class="logo">
+          </div>
+          <h2 id="get">Register and Join the Sanjivani Family</h2>
+        <div class="steps">
+                <div class="box1">
+                    <h1 id="stp">step-1</h1>
+                    <p id="stpp">Choose Department</p>
+                </div>
+                <span id="ar1">&rarr;</span>
+                <div class="box2">
+                    <h1 id="stp">step-2</h1>
+                    <p id="stpp">Choose Doctor</p>
+                </div>
+                <span id="ar2">&rarr;</span>
+                <div class="box3">
+                    <h1 id="stp">step-3</h1>
+                    <p id="stpp">Enter details&Book</p>
+                </div>
+                
+            
+        </div>
+         <div class="line"> </div>
+        </div>
+        <h1 id="motto2"> Every Touch with Compassion. Every Treatment with Excellence. Healing with Heart.</h1>
+
+        <div class="registration">
+             <div class="formbox">
+                 <form action="">
+                    <label for=""> Patient name</label><br>
+                    <input type="text" id="name" placeholder="Enter your name"> <br>
+                    <label for=""> Gender</label></label><br>
+                    <select name="" id=""><br>
+                        <option value="">Select your gender</option>
+                        <option value="">Male</option>
+                        <option value="">Female</option>
+                        <option value="">Other</option>
+                    </select><br>
+                    <label for=""> Blood Group</label></label><br>
+                    <select name="" id=""><br>
+                        <option value="">Select your Blood Group</option>
+                        <option value="">A+</option>
+                        <option value="">A-</option>
+                        <option value="">B+</option>
+                        <option value="">B-</option>
+                        <option value="">AB+</option>
+                        <option value="">AB-</option>
+                        <option value="">O+</option>
+                        <option value="">O-</option>
+                    </select><br>
+
+
+                    <label for="">Address</label><br>
+                    <textarea name="" id="address"></textarea><br>
+
+                    <div class="f2">
+                        <label for=""> Phone No:</label></label><br>
+                    <input type="text" id="phone" placeholder="Enter your phone number"><br>
+                    <label for="">Password</label><br>
+                    <input type="password" id="pasd" placeholder="Enter your password"><br>
+                    <label for="">Confirm password</label><br>
+                    <input type="password" id="pasd" placeholder="Confirm your password"><br>
+                    <!-- <label for="">Consultation date:</label><br> -->
+                    <!-- <input type="date" id="date"><br> -->
+                    <div class="btn">
+                      <button id="b1">
+                         REGISTER </button>
+                   </div>
+                    </div>
+                 </form>
+             </div>
+        </div>
+        
+
+    </div>
+
+</body>
+</html>

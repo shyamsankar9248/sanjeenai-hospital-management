@@ -1,0 +1,297 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar 
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 20px;
+    width: calc(100% - 40px);
+    height: 130px;
+    display: flex;
+    border-radius: 20px;
+    /* box-shadow: 0 4px 12px rgba(0,0,0,.3); */
+}
+.logo
+{
+
+    height: 200px;
+    width: 250px;
+
+}
+.line
+{
+    width:1320px;
+    height: 1px;
+    background-color: rgb(15, 138, 102);
+    margin-top: 138px;
+    position: absolute;
+    top: 0;
+    margin-left: 180px;
+    border: thin;
+        box-shadow: 0 4px 12px rgba(4, 4, 2, 1);
+
+
+}
+.steps
+{
+  display: flex;
+  justify-content: space-around;
+  
+  width: 50%;
+  margin-left: 500px;
+  margin-top: 30px;
+}
+.box1,.box2,.box3
+{ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: solid;
+    padding: 10px;
+    height: 45px;
+     border-radius: 10px;
+     border-color: rgb(116, 116, 116);
+     width: 180px;
+
+
+}
+#stp
+{
+  font-size:15px;
+  /* margin-left: 50px; */
+ color:  rgb(116, 116, 116);
+ padding-top: 10px;
+
+  
+}
+#stpp
+{
+    padding: 10px;
+     color:  rgb(116, 116, 116);
+
+   
+
+
+}
+span
+{
+    font-size:20px;
+  
+ /* color: rgb(18, 92, 177); */
+ font-size: 30px;
+ margin-top: 20px;
+  color:  rgb(116, 116, 116);
+
+
+
+}
+h2
+{
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 50px;
+        color: rgb(18, 92, 177);
+
+
+}
+.box1,.box2
+{
+    border-color:rgb(18, 92, 177);;
+}
+#ar1,#ar2
+{
+    color: rgb(18, 92, 177);
+}
+.logo2
+{
+    height: 300px;
+}
+.registration
+{
+    /* background-color: saddlebrown; */
+    margin-top: 340px;
+    height: 420px;
+    width: 800px;
+    margin-left: 300px;
+    padding: 30px;
+    display: flex;
+    border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(4, 4, 2, 1);
+        
+
+}
+.formpart
+{
+    margin-left: 100px;
+    width: 500px;
+    /* margin-top: 10px; */
+    align-items: center;
+    /* padding: 50px; */
+    line-height: 30px;
+    
+}
+.doc
+{
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(4, 4, 2, 1);
+    width: 250px;
+    height: 365px;
+
+}
+.docphoto
+{
+    height: 250px;
+     /* border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(4, 4, 2, 1); */
+}
+#doc_name
+{
+    font-size: 20px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+ .heading
+ {
+    color: rgb(75, 75, 75);
+    margin-top: 40px;
+      margin-left: 10px;
+      line-height: 25px;
+      
+
+
+ }
+ .btnlogo
+{
+    
+    
+    
+    height: 40px;
+    width: 40px;
+    
+
+}
+#b1:hover
+{
+     background-color:rgb(21, 82, 152);
+}
+#b2:hover
+{
+     background-color:rgb(20, 100, 192);
+
+        color: aliceblue;
+
+
+}
+#b1
+{
+    /* position: absolute; */
+    
+    /* top: 0; */
+    /* left: 0; */
+    margin-top: 15px;
+    /* margin-left: 200px; */
+    height: 46px;
+    width: 320px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(245, 243, 243, 0.926); 
+    border: 0cap;
+    background-color:rgb(20, 100, 192);
+    font-family: 'Montserrat', sans-serif;
+    color: aliceblue;
+    justify-content: center;
+    align-items: center;
+    /* font-size: large; */
+    display: flex;
+    gap: 10PX;
+    cursor: pointer;
+
+
+
+}
+#name,#phone,#date,#pasd
+{
+    width: 300px;
+    height: 40px;
+    border-radius: 10px;
+     
+      color: rgb(75, 75, 75);
+      padding: 7px;
+          /* box-shadow: 0 4px 12px rgba(4, 4, 2, 0.5); */
+          border-color:  rgb(185, 184, 184);
+
+    
+
+}
+.container
+{
+    padding-bottom: 50px;
+}
+#motto
+{
+    color:rgb(20, 100, 192);
+
+
+}
+#motto2
+{
+    margin-left: 100px;
+        color:rgb(20, 100, 192);
+
+}
+.formbox
+{
+    margin-left: 15px;
+    margin-top: 20px;
+}
+#b2
+{
+    /* position: absolute; */
+    
+    /* top: 0; */
+    /* left: 0; */
+    margin-top: 15px;
+    /* margin-left: 200px; */
+    height: 46px;
+    width: 320px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(245, 243, 243, 0.926); 
+    font-weight: bold;
+    background-color:rgb(252, 252, 253);
+    font-family: 'Montserrat', sans-serif;
+    color:rgb(20, 100, 192);;
+    justify-content: center;
+    align-items: center;
+    /* font-size: large; */
+    display: flex;
+    gap: 10PX;
+    cursor: pointer;
+
+
+
+}
+#qut
+{  
+    top: 0;
+    position: absolute;
+    margin-left: 220px;
+    margin-top: 220px;
+        color: rgb(18, 92, 177);
+        font-size: 40px;
+        /* padding: 50px; */
+}

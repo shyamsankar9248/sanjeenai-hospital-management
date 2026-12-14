@@ -1,0 +1,225 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static '/css/ortho_department.css'%}">
+</head>
+<body>
+    <div class="container">
+        <img src="{% static 'image/orthodep.png' %}" alt="">
+           <!-- navbar------------------------------------------------------------------- -->
+        <div class="navbar">
+
+            <div class="navleft">
+                 <img src="{% static 'image/logo.png' %}" alt="" class="logo">
+
+            </div>
+            <div class="navright">
+                    
+
+                    <a href="{% url 'home' %}"><h4>Home</h4></a>
+                    <a href="{% url 'fecilitypage'%}"><h4>Facilities & Services</h4></a>
+                    <a href="{% url 'department' %}"> <h4>Departments</h4></a>
+                    <a href="{% url 'docpage' %}"><h4>Doctors</h4></a>
+                    <!-- <h4>Education</h4> -->
+                    <h4>About Us</h4>
+                    <h4>Contactus</h4>
+            </div>
+            
+        </div>
+        <div class="depdis">
+                <h1 id="depthead">Orthopedic</h1>
+                <div class="paragraph">
+                    <p id="firstpara">The department of Internal Medicine consists of senior consultants, who have trained and worked at leading Medical Institutes in India.</p>
+                <p id="secondpara">Our hospital stands out as a leader in Internal Medicine services due to our unparalleled facilities, exceptional team of senior consultants, and state-of-the-art infrastructure.
+                Our cutting-edge facilities are equipped with the latest technology and diagnostic tools to ensure accurate and efficient diagnoses. The department provides broad range of services for diagnosis and treatment of multiple adult medical problems.</p>
+                </div>
+                <h1 id="dephead2">Advantages</h1>
+                <div class="Highlights">
+                  <div class="card1">
+                  <h1 id="line">|</h1>
+                  <p id="spcl">Advanced care for fractures</p>
+
+                   </div>
+                <div class="card2">
+                 <h1 id="line">|</h1>
+                 <p id="spcl">Joint replacement surgery for hips, knees, and shoulders.</p>
+                </div>
+                 <div class="card3">
+                 <h1 id="line">|</h1>
+                 <p id="spcl">Comprehensive spine care for back and neck disorders</p>
+                </div>
+                <div class="card4">
+                 <h1 id="line">|</h1>
+                 <p id="spcl">Advanced treatment for Dengue fever</p>
+                </div>
+            
+             </div>
+              <div class="Highlights2">
+                  <div class="card1">
+                  <h1 id="line">|</h1>
+                  <p id="spcl">Expert treatment for sports injuries and ligament tears.</p>
+
+                   </div>
+                <div class="card2">
+                 <h1 id="line">|</h1>
+                 <p id="spcl">Post-operative rehabilitation and physiotherapy support.</p>
+                </div>
+                 <div class="card3">
+                 <h1 id="line">|</h1>
+                 <p id="spcl">24×7 emergency orthopedic and trauma care. </p>
+                </div>
+                <div class="card4">
+                 <h1 id="line">|</h1>
+                 <p id="spcl">Personalized treatment plans focused on restoring mobility and improving quality of life</p>
+                </div>
+            
+            </div>
+                
+        </div>
+     <h1 id="ourdoc">Our Specialists</h1>
+
+        <div class="Doctors_proffiles">
+             <div class="first_row">
+                <div class="doc1_proffile">
+                    <div class="profile">
+                        <div class="effect">
+                            <div class="imganddis">
+                              <img src="{% static 'image/david.png' %}" alt="" class="docphoto">
+                               <h3>Name : DR.ABRAHAM</h3>
+                               <h3>Department :Ortho </h3>
+                               <h3>Op : Morning: 10:00 am  1:00 pm </h3>
+                               <h3 id="op">Afternoon: 2:00 pm  5:00 pm</h3>
+                            </div>
+                            
+                        </div>
+                        <div class="docdiscription">
+                            <h1>DR.ABRAHAM</h1>
+                            <p id="docpara">Dr. Abraham is a dedicated Ortho specialist with extensive experience in diagnosing, treating, and preventing a wide range of adult health conditions. He is committed to delivering compassionate, patient-centered care while focusing on accurate diagnosis, preventive healthcare, and long-term wellness. Dr.Abraham believes in building strong relationships with patients and providing personalized treatment plans to ensure the best possible health outcomes. General Medicine specialist with extensive experience in diagnosing, treating, and preventing a wide range of adult health conditions. </p>
+                              <div class="list">
+                              <h1>SPECIALIZATIONS </h1>
+                              <ul>
+                                <li> Fracture Management</li>
+                                <li>Joint Replacement Surgery (Hip, Knee, Shoulder)</li>
+                                <li>Sports Injury Treatment</li>
+                              </ul>
+                              <a href="{% url 'abraham_f'%}">
+                                <div class="btn">
+                              <button id="b1">
+                              <img src="{% static 'image/button.png'%}" alt="" class="btnlogo" >
+                                BOOK AN APPOINTMENT </button>
+                             </div>
+                              </a>
+                              
+                        </div>
+                        </div>
+                      
+                    </div>
+                </div>
+                
+             </div>
+             <!-- ----------------doctor4---------------------------------------------------- -->
+
+             <div class="second_row">
+                <div class="doc1_proffile">
+                    <div class="profile">
+                        <div class="effect">
+                            <div class="imganddis">
+                              <img src="{% static 'image/doc4.jpg' %}" alt="" class="docphoto4">
+                               <h3>Name : DR.EDVIN THOMAS</h3>
+                               <h3>Department : ortho</h3>
+                               <h3>Op : Morning: 10:00 am  1:00 pm </h3>
+                               <h3 id="op">Afternoon: 2:00 pm  5:00 pm</h3>
+                            </div>
+                            
+                        </div>
+                        <div class="docdiscription">
+                            <h1>DR.EDVIN THOMAS</h1>
+                            <p id="docpara">Dr. Edvin thomas is a dedicated ortho specialist with extensive experience in diagnosing, treating, and preventing a wide range of adult health conditions. He is committed to delivering compassionate, patient-centered care while focusing on accurate diagnosis, preventive healthcare, and long-term wellness. Dr.  Edvin thomas believes in building strong relationships with patients and providing personalized treatment plans to ensure the best possible health outcomes. General Medicine specialist with extensive experience in diagnosing, treating, and preventing a wide range of adult health conditions. </p>
+                              <div class="list">
+                              <h1>SPECIALIZATIONS </h1>
+                              <ul>
+                                <li>Spine Surgery</li>
+                                <li>Hand & Wrist Surgery</li>
+                                <li>Foot & Ankle Surgery</li>
+                              </ul>
+                              <a href="{% url 'edwin_f'%}">
+                                <div class="btn">
+                              <button id="b1">
+                              <img src="{% static 'image/button.png'%}" alt="" class="btnlogo" >
+                                BOOK AN APPOINTMENT </button>
+                             </div>
+                              </a>
+                              
+                        </div>
+                        </div>
+                      
+                    </div>
+                </div>
+                
+            </div>
+            
+         <!-- ----------------doctor3---------------------------------------------------- -->
+    
+                
+     <div class="footter">
+            <div class="nav2">
+                    <a href="{% url 'home' %}"><h4 id="fh">Home</h4></a>
+                    <a href="{% url 'fecilitypage'%}"><h4 id="fh">Facilities & Services</h4></a>
+                    <a href="{% url 'department' %}"> <h4 id="fh">Departments</h4></a>
+                    <a href="{% url 'docpage' %}"><h4 id="fh">Doctors</h4></a>
+                    <!-- <h4>Education</h4> -->
+                    <a href="{% url 'aboutpage' %}"> <h4 id="fh">About Us</h4></a>
+                    <a href="{% url 'contactpage' %}"><h4 id="fh">Contactus</h4></a>
+                    
+            </div>
+            <div class="ftcards">
+                <div class="card5">
+                <h2 id="chead">Office Address</h2>
+                <p id="cpara">Sanjivani Hospital Complex Limited,
+                Kanniyampuram Post,
+                Ottapalam,
+                Palakkad,
+                Kerala,
+                INDIA. Pin Code : 679 104.</p>
+            </div>
+            <div class="card6">
+                <h2 id="chead">Address of Nursing School</h2>
+                <p id="cpara">School of Nursing,
+                sanjivani Hospital Complex Ltd.
+                Kanniyampuram, Ottapalam
+                Palakkad,
+                Kerala State, IND</p>
+
+            </div>
+            <div class="card7">
+                <h2 id="chead">Address of Nursing college</h2>
+                <p id="cpara">Sanjivani Institute Of Nursing Sciences (VINS),
+                Manisseri, Ottapalam,
+                Palakkad,
+                Kerala. PIN: 679521</p>
+            </div>
+            <div class="card8">
+                <h2 id="chead">Telephone</h2>
+                <p id="cpara">0466-2344900 Hot line Number
+                0466-2244423 (Reception)
+                09061340123 (Reception) Mobile
+                0466-2244405 (Office)</p>
+            </div>
+
+            </div>
+            <div class="company">
+                <h4 id="cname">© 2026 sanjivani Hospital Complex Ltd. All Rights Reserved | Powered by Deep Codex</h4>
+            </div>
+
+            
+        </div>
+    
+    </div>
+    
+</body>
+</html>

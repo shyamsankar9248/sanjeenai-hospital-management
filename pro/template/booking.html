@@ -1,0 +1,121 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" href="{% static 'css/booking.css' %}">
+
+</head>
+<body>
+
+    <!-- navbar------------------------------------------------------------------- -->
+        <div class="navbar">
+
+            <div class="navleft">
+                 <img src="{% static 'image/logo.png' %}" alt="" class="logo">
+
+
+        
+         </div>
+           <h2>Get Your Appointment in 3 Simple Steps</h2>
+            <div class="steps">
+                <div class="box1">
+                    <h1 id="stp">step-1</h1>
+                    <p id="stpp">Choose Department</p>
+                </div>
+                <span>&rarr;</span>
+                <div class="box2">
+                    <h1 id="stp">step-2</h1>
+                    <p id="stpp">Choose Doctor</p>
+                </div>
+                <span>&rarr;</span>
+                <div class="box3">
+                    <h1 id="stp">step-3</h1>
+                    <p id="stpp">Enter details&Book</p>
+                </div>
+                
+            </div>
+         </div>
+         <div class="line">
+
+         </div>
+        </div>
+
+    <h1 id="ourdep">Departments</h1>
+    <div class="departments">
+        <!-- first row------------- -->
+        <div class="firstrow">
+            <a href="{% url 'gm_bookingpage'%}">
+                <div class="general">
+               <div class="img">
+                <img src="{% static 'image/general.jpg'%}" alt="" class="photos">
+            </div>
+            <h3>GENERAL MEDICINE</h3>
+         </div>
+            </a>
+         <a href="{% url 'ortho_bookingpage' %}">
+            <div class="general">
+            <div class="img">
+                <img src="{% static 'image/ortho.jpg'%}" alt="" class="photos">
+            </div>
+            <h3>ORTHO</h3>
+         </div>
+         </a>
+         <a href="{% url 'surjery_bookingpage' %}">
+            <div class="general">
+            <div class="img">
+                <img src="{% static 'image/surgery.jpg'%}" alt="" class="photos">
+            </div>
+            <h3>GENERAL SURGERY</h3>
+         </div>
+         </a>
+        </div>
+         <!-- second row------------------------------ -->
+        <div class="secondrow">
+            <div class="general">
+            <div class="img">
+                <img src="{% static 'image/Ophthalmology.jpg'%}" alt="" class="photos">
+            </div>
+            <h3>OPTHALMOLOGY</h3>
+         </div>
+         <div class="general">
+            <div class="img">
+                <img src="{% static 'image/Psychiatry.png'%}" alt="" class="photos">
+            </div>
+            <h3>PSYCHIATRY</h3>
+           </div>
+         <div class="general">
+            <div class="img">
+           </div>
+                 <img src="{% static 'image/ent.jpg'%}" alt="" class="photos">
+            <h3>ENT</h3>
+         </div>
+        </div>
+         <!-- third row------------------------------ -->
+        <div class="secondrow">
+            <div class="general">
+            <div class="img">
+                <img src="{% static 'image/Pediatrics.jpg'%}" alt="" class="photos">
+            </div>
+            <h3>PEDIATRICS</h3>
+         </div>
+         <div class="general">
+            <div class="img">
+                <img src="{% static 'image/pulmonologist.jpg'%}" alt="" class="photos">
+            </div>
+            <h3>PULMONOLLOGY</h3>
+           </div>
+         <div class="general">
+            <div class="img">
+                <img src="{% static 'image/Anesthesiology.jpg'%}" alt="" class="photos">
+            </div>
+            <h3>ANESTHESIOLOGY</h3>
+         </div>
+         </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,243 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/facility.css'%}">
+</head>
+<body>
+    <div class="container">
+        <img src="{% static 'image/facility.png' %}" alt="">
+           <!-- navbar------------------------------------------------------------------- -->
+        <div class="navbar">
+
+            <div class="navleft">
+                 <img src="{% static 'image/logo.png' %}" alt="" class="logo">
+
+            </div>
+            <div class="navright">
+                    
+
+                    <a href="{% url 'home' %}"><h4>Home</h4></a>
+                    <a href="{% url 'fecilitypage'%}"><h4>Facilities & Services</h4></a>
+                    <a href="{% url 'department' %}"> <h4>Departments</h4></a>
+                    <a href="{% url 'docpage' %}"><h4>Doctors</h4></a>
+                    <!-- <h4>Education</h4> -->
+                    <a href="{% url 'aboutpage' %}"> <h4>About Us</h4></a>
+                    <a href="{% url 'contactpage' %}"><h4>Contactus</h4></a>
+                    
+            </div>
+            
+        </div>
+                <!-- banner---------------------------------- -->
+        <h1 id="heading1"> Our Facilities & Services</h1>
+        <div class="banner">
+            <div class="firstrow">
+                <div class="section1">
+                    <div class="img_part">
+                        <img src="{% static 'image/icu.jpg' %}" alt="" class="f_img">
+                    </div>
+
+                    <div class="dis_part" >
+                        <h2 id="dis_head">Fully Equipped ICU</h2>
+                        <p>Modern Intensive Care Units (ICUs) utilize a combination of digital data integration, ergonomic architectural engineering, and advanced life-support systems to optimize critical care workflows and maximize patient safety</p>
+                        <h2 id="list_head">Features</h2>
+                        <ul>
+                            <li>Smart Infrastructure & Ergonomic Layouts</li>
+                            <li>Digital Systems & Predictive Intelligence</li>
+                            <li> Highly Specialized Patient Care Equipment</li>
+                            <li>Onstage/Offstage Separation</li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+                <!-- second row-------------------------------------- -->
+            <div class="secondrow">
+                <div class="section1">
+                    <div class="img_part">
+                        <img src="{% static 'image/operation.jpg' %}" alt="" class="f_img">
+                    </div>
+
+                    <div class="dis_part" >
+                        <h2 id="dis_head"> Modern Operation Theatres (OTs)</h2>
+                        <p>Modern Operation Theatres (OTs) have evolved from traditional surgical rooms into highly integrated, modular, and digitally connected surgical ecosystems designed to optimize workflow, guarantee sterility, and maximize patient safety</p>
+                        <h2 id="list_head">Features</h2>
+                        <ul>
+                            <li>AI, Robotics, and Tele-Connectivity</li>
+                            <li>Smart Ergonomics & Integrated Control</li>
+                            <li> Hybrid Surgical Suites</li>
+                            <li>Prefabricated Modular Architecture</li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+              <!-- thirdrow---------------------------------------- -->
+            <div class="thirdrow">
+                <div class="section1">
+                    <div class="img_part">
+                        <img src="{% static 'image/mri.jpg' %}" alt="" class="f_img">
+                    </div>
+
+                    <div class="dis_part" >
+                        <h2 id="dis_head"> Advanced MRI machine</h2>
+                        <p>An Advanced Magnetic Resonance Imaging (MRI) Machine utilizes powerful magnetic fields, radiofrequency pulses, and deep-learning computational algorithms to produce exceptionally high-resolution structural and functional images of soft tissues, nerves, and organs without utilizing ionizing radiation.</p>
+                        <h2 id="list_head">Features</h2>
+                        <ul>
+                            <li> Advanced Functional Imaging Modalities</li>
+                            <li> Patient-Centric Engineering</li>
+                            <li>Advanced Functional Imaging Modalities</li>
+                            <li> Deep Learning Reconstruction (DLR)</li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+             <!-- fourth row-------------------------------------- -->
+            <div class="thirdrow">
+                <div class="section1">
+                    <div class="img_part">
+                        <img src="{% static 'image/pharma.png' %}" alt="" class="f_img">
+                    </div>
+
+                    <div class="dis_part" >
+                        <h2 id="dis_head"> well-stocked pharmacy</h2>
+                        <p>A well-stocked pharmacy acts as a critical hub in the healthcare system, requiring precise inventory management, specialized storage infrastructure, and strict regulatory compliance to ensure medication availability and safety</p>
+                        <h2 id="list_head">Features</h2>
+                        <ul>
+                            <li> Essential Maintenance Medications</li>
+                            <li>Digital Verification Systems</li>
+                            <li>Clinical Diagnostic & Medical Supplies</li>
+                            <li>Nutritional & Preventive Care: </li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div> 
+
+         </div>
+            <div class="thirdrow">
+                <div class="section1">
+                    <div class="img_part">
+                        <img src="{% static 'image/ambulence.png' %}" alt="" class="f_img">
+                    </div>
+
+                    <div class="dis_part" >
+                        <h2 id="dis_head"> Mobile ICU Facility(Ambulance)</h2>
+                        <p>When every second counts, the Sanjivani Hospital Emergency Ambulance Service brings the hospital’s world-class clinical expertise directly to the patient. Designed to act as a mobile intensive care unit. Designed to act as a mobile intensive care unit, our specialized Force Traveller ICU Ambulances bridge the critical gap between the emergency scene and the hospital bed.</p>
+                        <h2 id="list_head">Features</h2>
+                        <ul>
+                            <li> 24/7 Emergency Dispatch</li>
+                            <li>Fully Equipped Mobile ICUs</li>
+                            <li>Spacious and Stable Patient Cabin</li>
+                            <li>Expert Emergency Medical Teams</li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div> 
+            <h1 id="our">Cashless Treatment/ Reimbursement Schemes/TPAs</h1>
+            <div class="Service">
+                <div class="crow1">
+                    <div class="card1">
+                            <img src="{% static 'image/echs.jpg'%}" alt="" class="servicelogo">
+                            <h2 id="c1head">ECHS</h2>
+                        </div>
+                        <div class="card2">
+                            <img src="{% static 'image/esi.png'%}" alt="" class="servicelogo_esi">
+                            <h2 id="c2head">ESI</h2>
+                        </div>
+                        <div class="card3">
+                            <img src="{% static 'image/star.png'%}" alt="" class="servicelogo">
+                            <h2 id="c3head">Star Helth</h2>
+                        </div>
+                        <div class="card4">
+                            <img src="{% static 'image/hdfc.jpg'%}" alt="" class="servicelogo">
+                            <h2 id="c4head">HDFC Ergo</h2>
+                    
+                        </div>  
+                    </div>
+                <div class="crow1">
+                        <div class="card1">
+                            <img src="{% static 'image/tata.png'%}" alt="" class="servicelogo">
+                            <h2 id="c1head">Tata AIG </h2>
+                        </div>
+                        <div class="card2">
+                            <img src="{% static 'image/medi.jpg'%}" alt="" class="servicelogo_esi">
+                            <h2 id="c4head">Medi Assist</h2>
+                        </div>
+                        <div class="card3">
+                            <img src="{% static 'image/fhpl.jpg'%}" alt="" class="servicelogo">
+                            <h2 id="c3head">Family Health Plan</h2>
+                        </div>
+                        <div class="card4">
+                            <img src="{% static 'image/max.jpg'%}" alt="" class="servicelogo">
+                            <h2 id="c4head">MAX Bhupa</h2>
+                    
+                        </div>  
+                 </div>
+                
+                
+
+            </div>
+            <!-- footer---------------------------------- -->
+             <div class="footter">
+            <div class="nav2">
+                    <a href="{% url 'home' %}"><h4 id="fh">Home</h4></a>
+                    <a href="{% url 'fecilitypage'%}"><h4 id="fh">Facilities & Services</h4></a>
+                    <a href="{% url 'department' %}"> <h4 id="fh">Departments</h4></a>
+                    <a href="{% url 'docpage' %}"><h4 id="fh">Doctors</h4></a>
+                    <!-- <h4>Education</h4> -->
+                    <a href="{% url 'aboutpage' %}"> <h4 id="fh">About Us</h4></a>
+                    <a href="{% url 'contactpage' %}"><h4 id="fh">Contactus</h4></a>
+                    
+            </div>
+            <div class="ftcards">
+                <div class="card5">
+                <h2 id="chead">Office Address</h2>
+                <p id="cpara">Sanjivani Hospital Complex Limited,
+                Kanniyampuram Post,
+                Ottapalam,
+                Palakkad,
+                Kerala,
+                INDIA. Pin Code : 679 104.</p>
+            </div>
+            <div class="card6">
+                <h2 id="chead">Address of Nursing School</h2>
+                <p id="cpara">School of Nursing,
+                sanjivani Hospital Complex Ltd.
+                Kanniyampuram, Ottapalam
+                Palakkad,
+                Kerala State, IND</p>
+
+            </div>
+            <div class="card7">
+                <h2 id="chead">Address of Nursing college</h2>
+                <p id="cpara">Sanjivani Institute Of Nursing Sciences (VINS),
+                Manisseri, Ottapalam,
+                Palakkad,
+                Kerala. PIN: 679521</p>
+            </div>
+            <div class="card8">
+                <h2 id="chead">Telephone</h2>
+                <p id="cpara">0466-2344900 Hot line Number
+                0466-2244423 (Reception)
+                09061340123 (Reception) Mobile
+                0466-2244405 (Office)</p>
+            </div>
+
+            </div>
+            <div class="company">
+                <h4 id="cname">© 2026 sanjivani Hospital Complex Ltd. All Rights Reserved | Powered by Deep Codex</h4>
+            </div>
+
+            
+        </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+django.shortcuts import render
+
+# Create your views here.
+def show(request):
+    return render(request,'page.html')
+def dep(request):
+    return render(request,'department.html')
+def doc(request):
+    return render(request,'doctorpage.html')
+def general(request):
+    return render(request,'generalm.html')
+def ortho(request):
+    return render(request,'ortho_department.html')
+def surgery(request):
+    return render(request,'surgery.html')
+def fecility(request):
+    return render(request,'facility.html')
+def about(request):
+    return render(request,'about.html')
+def contact(request):
+    return render(request,'contact.html')
+def book(request):
+    return render(request,'booking.html')
+def gm_book(request):
+    return render(request,'gm_booking.html')
+def ortho_book(request):
+    return render(request,'ortho_booking.html')
+def surjery_book(request):
+    return render(request,'surjery_booking.html')
+def registration(request):
+    return render(request,'registration.html')
+def new(request):
+    return render(request,'new_patient.html')
+def sinu(request):
+    return render(request,'sainu_booking.html')
+def gomas(request):
+    return render(request,'gomas.html')
+def aleena(request):
+    return render(request,'aleena.html')
+def abrham(request):
+    return render(request,'abraham.html')
+def edwin(request):
+    return render(request,'edwin.html')
+def ravi(request):
+    return render(request,'ravi_f_doc.html')
+def sainu_f(request):
+    return render(request,'sainu_f_doc.html')
+def abraham_f(request):
+    return render(request,'abraham_f_doc.html')
+def edwin_f(request):
+    return render(request,'edwin_f_doc.html')
+def gomas_f(request):
+    return render(request,'gomas_f_doc.html')
+def aleena_f(request):
+    return render(request,'aleena_f_doc.html')
+def nwe_f(request):
+    return render(request,'new_patient_f.html')
